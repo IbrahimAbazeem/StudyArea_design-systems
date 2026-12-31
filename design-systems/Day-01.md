@@ -1,5 +1,9 @@
 # Day 1: What is system design? Start with one server
 
+## Voice note
+
+[Listen to the spoken lesson summary](audio/day-01.mp3)
+
 **Track:** System design (main track), Module SD1: Fundamentals and trade-offs
 **Course (backbone):** freeCodeCamp.org, *System Design Course – APIs, Databases, Caching, CDNs, Load Balancing & Production Infra*, developed by Hayk Simonyan (published April 2026)
 

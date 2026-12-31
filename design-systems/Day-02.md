@@ -1,5 +1,9 @@
 # Day 2: Trade-offs: SQL vs NoSQL, CAP, consistency, batch vs stream
 
+## Voice note
+
+[Listen to the spoken lesson summary](audio/day-02.mp3)
+
 **Track:** Software system design (Track 1)
 **Module:** SD1 Fundamentals and trade-offs
 **Video:** "System Design Was HARD - Until You Knew the Trade-Offs" by ByteByteGo
